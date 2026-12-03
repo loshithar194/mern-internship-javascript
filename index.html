@@ -1,59 +1,13 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Calculator</title>
-
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="style.css">
-</head>
-
-<body class="bg-gray-100 min-h-screen flex items-center justify-center">
-
-    <div class="calculator bg-white p-6 rounded-xl shadow-lg w-80">
-
-        <h1 class="text-2xl font-bold text-center mb-5">
-            Calculator
-        </h1>
-
-        <input type="text" id="display"
-            class="w-full border rounded-lg p-3 text-right text-xl mb-2"
-            placeholder="0" readonly>
-
-        <p id="error" class="text-red-500 text-sm mb-3"></p>
-
-        <div class="grid grid-cols-4 gap-3">
-
-            <button onclick="clearDisplay()" class="bg-red-500 text-white p-3 rounded-lg">C</button>
-            <button onclick="deleteLast()" class="bg-gray-300 p-3 rounded-lg">DEL</button>
-            <button onclick="addValue('%')" class="bg-gray-300 p-3 rounded-lg">%</button>
-            <button onclick="addValue('/')" class="bg-blue-500 text-white p-3 rounded-lg">/</button>
-
-            <button onclick="addValue('7')" class="bg-gray-200 p-3 rounded-lg">7</button>
-            <button onclick="addValue('8')" class="bg-gray-200 p-3 rounded-lg">8</button>
-            <button onclick="addValue('9')" class="bg-gray-200 p-3 rounded-lg">9</button>
-            <button onclick="addValue('*')" class="bg-blue-500 text-white p-3 rounded-lg">*</button>
-
-            <button onclick="addValue('4')" class="bg-gray-200 p-3 rounded-lg">4</button>
-            <button onclick="addValue('5')" class="bg-gray-200 p-3 rounded-lg">5</button>
-            <button onclick="addValue('6')" class="bg-gray-200 p-3 rounded-lg">6</button>
-            <button onclick="addValue('-')" class="bg-blue-500 text-white p-3 rounded-lg">-</button>
-
-            <button onclick="addValue('1')" class="bg-gray-200 p-3 rounded-lg">1</button>
-            <button onclick="addValue('2')" class="bg-gray-200 p-3 rounded-lg">2</button>
-            <button onclick="addValue('3')" class="bg-gray-200 p-3 rounded-lg">3</button>
-            <button onclick="addValue('+')" class="bg-blue-500 text-white p-3 rounded-lg">+</button>
-
-            <button onclick="addValue('0')" class="bg-gray-200 p-3 rounded-lg col-span-2">0</button>
-            <button onclick="addValue('.')" class="bg-gray-200 p-3 rounded-lg">.</button>
-            <button onclick="calculate()" class="bg-green-500 text-white p-3 rounded-lg">=</button>
-
-        </div>
-    </div>
-
-    <script src="script.js"></script>
-
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>mr-diy</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
 </html>
